@@ -36,10 +36,82 @@
   </div>
 
   <!-- LOGIN MODAL -->
-  <div id="myModal" class="modal modal-open">
-    <div class="modal-content">
-      <span class="close-button">&times;</span>
-      <h2>TEST LOGIN MODAL KEME KEME</h2>
+  <div id="myModal" class="modal-overlay">
+    <div class="modal-content bg-white p-4 rounded">
+      <button class="close-button btn btn-light" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+
+      <div class="login">
+        <h3 class="mb-3 text-center">Login</h3>
+        <form id="loginForm" novalidate>
+          <div class="mb-3">
+            <label for="loginemail" class="form-label">Email</label>
+            <input type="email" id="loginemail" name="loginemail" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" name="password" class="form-control" required>
+          </div>
+
+          <div class="show-password mb-3">
+            <input type="checkbox" id="showPass" class="form-check-input showPassword">
+            <label class="form-check-label mt-1">Show password</label>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <button type="submit" class="btn btn-primary">Login</button>
+            <a href="#" id="showRegisterForm">Create account</a>
+          </div>
+
+        </form>
+      </div>
+
+      <div class="register" style="display: none;">
+        <h3 class="mb-3 text-center">Register</h3>
+        <form id="registerForm" novalidate>
+          <div class="mb-3">
+            <label for="registerfname" class="form-label">First Name</label>
+            <input type="text" id="registerfname" name="registerfname" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registerlname" class="form-label">Last Name</label>
+            <input type="text" id="registerlname" name="registerlname" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registerphone" class="form-label">Phone</label>
+            <input type="text" id="registerphone" name="registerphone" class="form-control" inputmode="numeric" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registeremail" class="form-label">Email</label>
+            <input type="email" id="registeremail" name="registeremail" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registerpassword" class="form-label">Password</label>
+            <input type="password" id="registerpassword" name="registerpassword" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registerconfirmpassword" class="form-label">Confirm Password</label>
+            <input type="password" id="registerconfirmpassword" name="registerconfirmpassword" class="form-control" required>
+          </div>
+
+          <div class="show-password mb-3">
+            <input type="checkbox" id="showPassReg" class="form-check-input showPassword">
+            <label for="showPass" class="form-check-label mt-1">Show password</label>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <button type="submit" class="btn btn-success">Register</button>
+            <a href="#" id="showLoginForm">Have an account? Login</a>
+          </div>
+
+        </form>
+      </div>
+
     </div>
   </div>
 
@@ -94,7 +166,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/vinyl/sos-vinyl.webp" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -114,7 +186,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/cardigan/lover-cardigan.webp" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -134,7 +206,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/posters/harry-poster.jpg" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -154,7 +226,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/cardigan/red-cardigan.jpg" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -174,7 +246,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/posters/tay-poster.jpg" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -194,7 +266,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/vinyl/thisiswhy-vinyl.webp" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -214,7 +286,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/vinyl/eternalbetter-vinyl.jpg" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -234,7 +306,7 @@
       <div class="zoom">
         <div class="product-list col">
           <div class="list-card">
-            <img src="./img/dummy.png" alt="">
+            <img src="./img/posters/sabrina-poster.jpg" alt="">
             <div class="list-content my-1 mx-3">
               <h5 class="list-title">Product 1</h5>
             </div>
@@ -258,6 +330,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
   <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
   <script src="./node_modules/jquery/dist/jquery.min.js"></script>
+  <script src="./node_modules/jquery-validation/dist/jquery.validate.min.js"></script>
   <script src="./js/script.js"></script>
 </body>
 </html>

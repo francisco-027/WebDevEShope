@@ -35,57 +35,81 @@
     </div>
   </div>
 
-  <div id="myModal" class="modal modal-open">
-    <div class="modal-content">
-      <div class="close-modal">
-      <span class="close-button"><i class="fa-solid fa-xmark"></i></span>
+  <!-- LOGIN MODAL -->
+  <div id="myModal" class="modal-overlay">
+    <div class="modal-content bg-white p-4 rounded">
+      <button class="close-button btn btn-light" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+
+      <div class="login">
+        <h3 class="mb-3 text-center">Login</h3>
+        <form id="loginForm" novalidate>
+          <div class="mb-3">
+            <label for="loginemail" class="form-label">Email</label>
+            <input type="email" id="loginemail" name="loginemail" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" name="password" class="form-control" required>
+          </div>
+
+          <div class="show-password mb-3">
+            <input type="checkbox" id="showPass" class="form-check-input showPassword">
+            <label class="form-check-label mt-1">Show password</label>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <button type="submit" class="btn btn-primary">Login</button>
+            <a href="#" id="showRegisterForm">Create account</a>
+          </div>
+
+        </form>
       </div>
 
-      <div class="modal-container d-flex">
-      <div class="login-image"> <!-- left side -->
-        <img src="https://i.postimg.cc/T3sqQFZS/super-happy-memes.jpg" alt="login-image">
-      </div>
+      <div class="register" style="display: none;">
+        <h3 class="mb-3 text-center">Register</h3>
+        <form id="registerForm" novalidate>
+          <div class="mb-3">
+            <label for="registerfname" class="form-label">First Name</label>
+            <input type="text" id="registerfname" name="registerfname" class="form-control" required>
+          </div>
 
-      <div class="login"> <!-- right side -->
-        <div class="login-form-container">
-          <h2 class="text-center mb-4">Login to your account</h2>
-          <form class="login-form" id="loginForm">
-            <div class="mb-3">
-              <label for="email" class="form-label">Email</label>
-              <input type="text" class="form-control" name="loginemail" id="loginemail" placeholder="Enter your email">
-            </div>
-            <div class="mb-3">
-              <label for="password" class="form-label">Password</label>
-              <input type="password" class="form-control" name="password" id="password" placeholder="Enter your password">
-              <input type="checkbox" id="showPass">
-              <label for="showPass">Show Password</label>
-            </div>
-            <button type="submit" class="btn btn-primary w-100">Login</button>
-            <p>Don't have an account? <a href="#" id="showRegisterForm">Sign up</a></p>
-          </form>
-        </div>
-        </div>
+          <div class="mb-3">
+            <label for="registerlname" class="form-label">Last Name</label>
+            <input type="text" id="registerlname" name="registerlname" class="form-control" required>
+          </div>
 
-        <div class="register">
-        <div class="register-form-container">
-          <h2 class="text-center mb-4">Create an account</h2>
-          <form class="register-form" id="registerForm">
-            <div class="mb-3">
-              <label for="email" class="form-label">Email</label>
-              <input type="text" class="form-control" name="registeremail" id="registeremail" placeholder="Enter your email">
-            </div>
-            <div class="mb-3">
-              <label for="password" class="form-label">Password</label>
-              <input type="password" class="form-control" name="registerpassword" id="registerpassword" placeholder="Enter your password">
-              <input type="checkbox" id="showPass">
-              <label for="showPass">Show Password</label>
-            </div>
-            <button type="submit" class="btn btn-primary w-100">Sign Up</button>
-            <p>Have an account? <a href="#" id="showLoginForm">Login</a></p>
-          </form>
-        </div>
-        </div>
+          <div class="mb-3">
+            <label for="registerphone" class="form-label">Phone</label>
+            <input type="text" id="registerphone" name="registerphone" class="form-control" inputmode="numeric" required>
+          </div>
 
+          <div class="mb-3">
+            <label for="registeremail" class="form-label">Email</label>
+            <input type="email" id="registeremail" name="registeremail" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registerpassword" class="form-label">Password</label>
+            <input type="password" id="registerpassword" name="registerpassword" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="registerconfirmpassword" class="form-label">Confirm Password</label>
+            <input type="password" id="registerconfirmpassword" name="registerconfirmpassword" class="form-control" required>
+          </div>
+
+          <div class="show-password mb-3">
+            <input type="checkbox" id="showPassReg" class="form-check-input showPassword">
+            <label for="showPass" class="form-check-label mt-1">Show password</label>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <button type="submit" class="btn btn-success">Register</button>
+            <a href="#" id="showLoginForm">Have an account? Login</a>
+          </div>
+
+        </form>
       </div>
 
     </div>
